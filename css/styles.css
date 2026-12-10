@@ -29,6 +29,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .login-hero{background:linear-gradient(155deg,#4a86b6,var(--navy) 45%,var(--navy-2));color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between}
 .login-hero .brand{font-weight:800;letter-spacing:.14em;font-size:1.3rem}
 .login-hero h1{color:#fff;font-size:2rem;max-width:16ch;margin-top:3rem}
+.logo{display:block;width:auto;max-width:100%}
+.login-hero .logo{height:58px}
+.side .logo{height:38px;margin-bottom:8px}
 .login-hero p{max-width:44ch;opacity:.85}
 .login-hero ul{padding-left:1.1rem;opacity:.9}
 .login-panel{background:#fff;--card:#fff;--ink:#1b2333;--muted:#5d6779;--line:#dfe4ee;--bg:#f7f9fc;--title:#3a76a6;color:var(--ink);display:flex;align-items:center;justify-content:center;padding:32px 20px}
