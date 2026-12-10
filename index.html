@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Acceso | Gestión Docente CERTUS</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/guard.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+</head>
+<body>
+<div class="login-wrap">
+  <section class="login-hero">
+    <div class="brand">CERTUS</div>
+    <div class="hero-body">
+      <h1>Sistema de Gestión del Legajo Docente</h1>
+      
+      
+    </div>
+    <small style="opacity:.85">Escuela de Educación Superior CERTUS</small>
+  </section>
+
+  <section class="login-panel">
+    <div class="login-card">
+      <h2>Iniciar sesión</h2>
+      <p style="color:var(--muted)">Usa tu cuenta institucional <b id="dom"></b>.</p>
+      <div id="msg" aria-live="polite"></div>
+      <button class="btn g-btn" id="btn-google" type="button">
+        <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        Continuar con Google
+      </button>
+      <form class="form" style="margin-top:1rem">
+        <div class="full" id="mail-box"><label for="mail">Correo institucional</label><input id="mail" type="email" autocomplete="username" maxlength="120"></div>
+        <div class="full"><label for="pass">Contraseña</label><input id="pass" type="password" autocomplete="current-password" maxlength="72"></div>
+        <div class="full"><button class="btn accent" id="btn-entrar" type="submit">Ingresar</button></div>
+        <div class="full" id="extra"><button class="btn ghost sm" id="btn-crear" type="button">Crear cuenta</button> <button class="btn ghost sm" id="btn-olvide" type="button">Olvidé mi contraseña</button></div>
+      </form>
+      <p class="fine">Solo pueden ingresar cuentas institucionales con un rol asignado por el Administrador.</p>
+    </div>
+  </section>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
